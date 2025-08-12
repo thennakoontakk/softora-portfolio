@@ -1,0 +1,269 @@
+.technologies {
+  padding: 6rem 0;
+  background: transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.technologies-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Technologies Header */
+.tech-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.tech-header-image {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 30px rgba(139, 92, 246, 0.3));
+}
+
+/* Technology Logos */
+.tech-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  margin-bottom: 6rem;
+  justify-items: center;
+}
+
+.tech-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  min-height: 180px;
+  justify-content: center;
+}
+
+.tech-logo:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
+}
+
+.tech-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  transition: transform 0.3s ease;
+}
+
+.tech-logo:hover .tech-icon {
+  transform: scale(1.1);
+}
+
+.tech-icon svg,
+.tech-icon img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.tech-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* Why Build Section */
+.why-build {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.why-build-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.why-build-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: white;
+  background: linear-gradient(135deg, #ffffff 0%, #8b5cf6 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.why-build-arrow {
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+.why-build-arrow:hover {
+  color: #8b5cf6;
+  transform: translateX(10px);
+}
+
+.why-build-content {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .technologies {
+    padding: 5rem 0;
+  }
+  
+  .technologies-container {
+    padding: 0 2rem;
+  }
+  
+  .tech-logos {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 5rem;
+  }
+  
+  .tech-logo {
+    padding: 1.5rem;
+    min-height: 160px;
+  }
+  
+  .why-build {
+    gap: 3rem;
+  }
+  
+  .why-build-title {
+    font-size: 2.5rem;
+  }
+  
+  .why-build-content {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .technologies {
+    padding: 4rem 0;
+  }
+  
+  .technologies-container {
+    padding: 0 1rem;
+  }
+  
+  .tech-header {
+    margin-bottom: 3rem;
+  }
+  
+  .tech-header-image {
+    max-width: 90%;
+  }
+  
+  .tech-logos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+  
+  .tech-logo {
+    padding: 1.5rem 1rem;
+    min-height: 140px;
+  }
+  
+  .tech-icon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .tech-icon svg,
+  .tech-icon img {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .tech-name {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+  }
+  
+  .why-build {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .why-build-title {
+    font-size: 2.2rem;
+  }
+  
+  .why-build-content {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .technologies {
+    padding: 3rem 0;
+  }
+  
+  .tech-header {
+    margin-bottom: 2rem;
+  }
+  
+  .tech-logos {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  
+  .tech-logo {
+    padding: 1.2rem;
+    min-height: 120px;
+  }
+  
+  .tech-icon {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .tech-icon svg,
+  .tech-icon img {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .tech-name {
+    font-size: 0.8rem;
+  }
+  
+  .why-build {
+    gap: 1.5rem;
+  }
+  
+  .why-build-title {
+    font-size: 1.8rem;
+  }
+  
+  .why-build-content {
+    font-size: 0.9rem;
+  }
+}
